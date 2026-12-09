@@ -98,6 +98,31 @@ figcaption {
   margin-top: 6px;
 }
 
+table.data {
+  margin: 18px auto;
+  border-collapse: collapse;
+  color: #000099;
+  font-size: 0.95rem;
+}
+
+table.data caption {
+  font-size: 0.85rem;
+  font-style: italic;
+  color: #000;
+  margin-bottom: 6px;
+}
+
+table.data th,
+table.data td {
+  border: 1px solid #000099;
+  padding: 4px 14px;
+  text-align: center;
+}
+
+table.data thead th {
+  background: rgba(0, 0, 153, 0.08);
+}
+
 a {
   color: #0000cc;
 }
