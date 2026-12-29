@@ -99,6 +99,16 @@ figcaption {
   margin-top: 6px;
 }
 
+.table-scroll {
+  max-width: 100%;
+  margin: 18px 0;
+  overflow-x: auto;
+}
+
+.table-scroll table.data {
+  margin: 0 auto;
+}
+
 table.data {
   margin: 18px auto;
   border-collapse: collapse;
@@ -124,8 +134,19 @@ table.data thead th {
   background: rgba(0, 0, 153, 0.08);
 }
 
+.table-note {
+  color: #000;
+  font-size: 0.85rem;
+}
+
 a {
   color: #0000cc;
+}
+
+a:focus-visible,
+.table-scroll:focus-visible {
+  outline: 3px solid #000099;
+  outline-offset: 3px;
 }
 
 nav.pager {

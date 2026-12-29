@@ -26,7 +26,7 @@
     <li><a href="3.htm">Un vote conservateur</a></li>
     <li><a href="4.htm">Pourquoi ?</a></li>
     <li><a href="5.htm">Bibliographie</a></li>
-    <li><a class="current" href="6.htm">Histogramme</a></li>
+    <li><a class="current" aria-current="page" href="6.htm">Histogramme</a></li>
     <li><a href="7.htm">Glossaire</a></li>
   </ul>
 </nav>
@@ -38,30 +38,37 @@
     <figcaption>Intentions de vote comparées</figcaption>
   </figure>
   <h3>Données de l'histogramme</h3>
-  <table class="data">
-    <caption>Intentions de vote au premier tour de l'élection présidentielle de 2002, en %.</caption>
-    <thead>
-      <tr>
-        <th scope="col">Candidat</th>
-        <th scope="col">Ensemble de la population</th>
-        <th scope="col">Agriculteurs</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr><th scope="row">Arlette Laguiller</th><td>6</td><td>6</td></tr>
-      <tr><th scope="row">Olivier Besancenot</th><td>1</td><td>0,5</td></tr>
-      <tr><th scope="row">Robert Hue</th><td>4,5</td><td>2</td></tr>
-      <tr><th scope="row">Lionel Jospin</th><td>22</td><td>13</td></tr>
-      <tr><th scope="row">Jean-Pierre Chevènement</th><td>12</td><td>6</td></tr>
-      <tr><th scope="row">Noël Mamère</th><td>7</td><td>4</td></tr>
-      <tr><th scope="row">François Bayrou</th><td>4,5</td><td>9,5</td></tr>
-      <tr><th scope="row">Alain Madelin</th><td>5</td><td>10</td></tr>
-      <tr><th scope="row">Jacques Chirac</th><td>24</td><td>39</td></tr>
-      <tr><th scope="row">Charles Pasqua</th><td>2,5</td><td>4</td></tr>
-      <tr><th scope="row">Bruno Mégret</th><td>2</td><td>1</td></tr>
-      <tr><th scope="row">Jean-Marie Le Pen</th><td>9,5</td><td>5</td></tr>
-    </tbody>
-  </table>
+  <div class="table-scroll" role="region" aria-label="Intentions de vote comparées de la population et des agriculteurs" tabindex="0">
+    <table class="data">
+      <caption>Intentions de vote au premier tour de l'élection présidentielle de 2002, en %.</caption>
+      <thead>
+        <tr>
+          <th scope="col">Candidat</th>
+          <th scope="col">Ensemble de la population</th>
+          <th scope="col">Agriculteurs</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">Arlette Laguiller</th><td>6</td><td>6</td></tr>
+        <tr><th scope="row">Olivier Besancenot</th><td>1</td><td>0,5</td></tr>
+        <tr><th scope="row">Robert Hue</th><td>4,5</td><td>2</td></tr>
+        <tr><th scope="row">Lionel Jospin</th><td>22</td><td>13</td></tr>
+        <tr><th scope="row">Jean-Pierre Chevènement</th><td>12</td><td>6</td></tr>
+        <tr><th scope="row">Noël Mamère</th><td>7</td><td>4</td></tr>
+        <tr><th scope="row">François Bayrou</th><td>4,5</td><td>9,5</td></tr>
+        <tr><th scope="row">Alain Madelin</th><td>5</td><td>10</td></tr>
+        <tr><th scope="row">Jacques Chirac</th><td>24</td><td>39</td></tr>
+        <tr><th scope="row">Charles Pasqua</th><td>2,5</td><td>4</td></tr>
+        <tr><th scope="row">Bruno Mégret</th><td>2</td><td>1</td></tr>
+        <tr><th scope="row">Jean-Marie Le Pen</th><td>9,5</td><td>5</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="table-note">
+    <strong>Source :</strong> retranscription de l'histogramme original. L'exposé
+    ne précise ni l'institut ni la date du sondage. Il s'agit d'intentions de vote,
+    et non des résultats du scrutin présentés dans <a href="2.htm">Les chiffres</a>.
+  </p>
 </main>
 
 <nav class="pager" aria-label="Pagination">
