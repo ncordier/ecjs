@@ -7,12 +7,14 @@ presidential elections. All content is in French.
 ## Structure
 
 ```
-index.htm … 7.htm   current site (HTML5, semantic markup)
-style.css           shared stylesheet
-images/             the only image folder — shared by both versions
-                    (0.jpg, 1.jpg, 2.jpg, barre.gif)
-archive/            the original 2004 site, kept for reference
-                    (its pages load images from ../images/)
+index.htm … 7.htm             current site (HTML5, semantic markup)
+style.css                     shared stylesheet
+images/                       the only image folder — shared by both versions
+                              (0.jpg, 1.jpg, 2.jpg, barre.gif)
+archive/                      the original 2004 site, kept for reference
+                              (its pages load images from ../images/)
+tests/validate_site.py        standard-library checks for the current pages
+.github/workflows/            CI running the same validation
 ```
 
 Pages: `index.htm` (home) plus seven sections — `1.htm` Introduction,
@@ -26,10 +28,23 @@ Pages: `index.htm` (home) plus seven sections — `1.htm` Introduction,
 - The archive's own "Quitter le site" link (`../index.htm`) leads back to the
   current site.
 
+## Validation
+
+Run the same check locally that GitHub Actions runs for pushes and pull requests:
+
+```sh
+python3 tests/validate_site.py
+```
+
+The validator uses only the Python standard library. It checks balanced markup,
+local links and assets, image text alternatives, current-page navigation, and
+accessible wrappers around data tables. Archived pages are excluded so the
+original site remains verbatim.
+
 ## Technical notes
 
 - All HTML/CSS files are **UTF-8** and declare `<meta charset="utf-8">`.
-- No build step, no JavaScript, no external dependencies — plain static files.
+- The site has no build step, no JavaScript, and no external dependencies — plain static files.
 - Serve the folder with any static file server, e.g.:
 
   ```sh
